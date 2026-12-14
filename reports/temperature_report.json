@@ -1,0 +1,16 @@
+[
+    {
+        "chunk": 1,
+        "records": 8,
+        "missing": 2,
+        "mean": 4.783333333333333,
+        "median": 4.800000000000001,
+        "std": 0.40207793606049386,
+        "group_sums": {
+            "Warehouse A": 13.4,
+            "Warehouse B": 15.3
+        },
+        "total_sum": 28.699999999999996,
+        "invariant": true
+    }
+]
